@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Consulenza tecnica",
   description:
     "Analizziamo il processo produttivo, sviluppiamo strategie di lavorazione e affianchiamo il reparto tecnico per aumentare produttività, qualità ed efficienza.",
-  image: "/images/servizi/consulenza-tecnica-hero.png",
+  image: "/images/servizi/consulenza-tecnica-hero.jpg",
 });
 
 const breadcrumbJsonLd = {
@@ -94,7 +94,7 @@ export default function ConsulenzaTecnicaPage() {
         <div className="mx-auto max-w-7xl px-6 pt-16">
           <div className="relative aspect-[21/9] rounded-lg overflow-hidden">
             <Image
-              src="/images/servizi/consulenza-tecnica-hero.png"
+              src="/images/servizi/consulenza-tecnica-hero.jpg"
               alt="Tecnico Scassellati al lavoro su un progetto CAD/CAM"
               fill
               className="object-cover"

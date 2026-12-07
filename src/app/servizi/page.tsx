@@ -9,7 +9,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Servizi",
   description:
     "Consulenza tecnica, formazione e assistenza: non ci limitiamo a vendere macchine, supportiamo ogni fase del tuo processo produttivo.",
-  image: "/images/servizi/consulenza-tecnica-hero.png",
+  image: "/images/servizi/consulenza-tecnica-hero.jpg",
 });
 
 const services = [
@@ -19,7 +19,7 @@ const services = [
       "Analizziamo lavorazioni, strategie CAM, utensili e tempi ciclo per migliorare produttività, qualità ed efficienza.",
     href: "/servizi/consulenza-tecnica",
     cta: "Scopri il servizio",
-    image: "/images/servizi/consulenza-tecnica.png",
+    image: "/images/servizi/consulenza-tecnica.jpg",
   },
   {
     title: "Formazione",

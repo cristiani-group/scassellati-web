@@ -38,7 +38,7 @@ const categories = [
     slug: "tornitura",
     title: "Tornitura",
     description: "Torni CNC, fantina mobile, plurimandrino, alimentatori di barre.",
-    image: "/images/soluzioni/tornitura.png",
+    image: "/images/soluzioni/tornitura.jpg",
   },
   {
     slug: "rettifica",

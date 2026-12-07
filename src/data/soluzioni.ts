@@ -29,7 +29,7 @@ export const areas = [
     title: "Macchine per lamiera",
     description:
       "Piegatrici, punzonatrici, taglio laser, taglio ad acqua. Soluzioni integrate per lavorazioni lamiera leggere e strutturali.",
-    image: "/images/soluzioni/lamiera.png",
+    image: "/images/soluzioni/lamiera.jpg",
   },
   {
     slug: "utensili",
@@ -71,14 +71,14 @@ export const areas = [
     title: "Lavorazione plastica",
     description:
       "Presse per stampaggio termoplastico, refrigerazione, accessori e sistemi per lo stampaggio ad alte prestazioni.",
-    image: "/images/soluzioni/lavorazione-plastica.png",
+    image: "/images/soluzioni/lavorazione-plastica.jpg",
   },
   {
     slug: "finitura-trattamenti",
     title: "Finitura e trattamenti",
     description:
       "Impianti per trattamenti termici e superficiali, sabbiatura, lavaggio, verniciatura e altre finiture post-lavorazione.",
-    image: "/images/soluzioni/finitura-trattamenti.png",
+    image: "/images/soluzioni/finitura-trattamenti.jpg",
   },
 ];
 
@@ -130,7 +130,7 @@ export const soluzioniPages: Record<string, SolutionCategory> = {
       {
         name: "CAD/CAM",
         description: "Programmazione e simulazione digitale dei cicli di lavorazione.",
-        image: "/images/soluzioni/software-cadcam.png",
+        image: "/images/soluzioni/software-cadcam.jpg",
         brands: [
           {
             name: "Hexagon",
@@ -210,7 +210,7 @@ export const soluzioniPages: Record<string, SolutionCategory> = {
       {
         name: "Celle robotizzate",
         description: "Automazione robotizzata per carico e scarico macchina.",
-        image: "/images/soluzioni/automazione-celle-robotizzate.png",
+        image: "/images/soluzioni/automazione-celle-robotizzate.jpg",
         brands: [{ name: "Precision Robotica", url: "https://www.precisionrobotica.it/" }],
       },
       {
@@ -304,7 +304,7 @@ export const asportazionePages: Record<string, SolutionCategory> = {
       {
         name: "Centri di lavoro verticali",
         description: "Fresatura verticale per pezzi di media e piccola dimensione.",
-        image: "/images/soluzioni/fresatura-centri-verticali.png",
+        image: "/images/soluzioni/fresatura-centri-verticali.jpg",
         brands: [
           { name: "United Machining", url: "https://www.machining.com" },
           { name: "Emco", url: "https://www.emco-world.com/it/" },
@@ -313,13 +313,13 @@ export const asportazionePages: Record<string, SolutionCategory> = {
       {
         name: "Centri di lavoro orizzontali",
         description: "Fresatura orizzontale per lavorazioni complesse su più lati.",
-        image: "/images/soluzioni/fresatura-centri-orizzontali.png",
+        image: "/images/soluzioni/fresatura-centri-orizzontali.jpg",
         brands: [{ name: "MCM", url: "https://www.mcmspa.it/" }],
       },
       {
         name: "Centri di lavoro a 5 assi",
         description: "Lavorazioni simultanee a 5 assi per geometrie complesse.",
-        image: "/images/soluzioni/fresatura-5-assi.png",
+        image: "/images/soluzioni/fresatura-5-assi.jpg",
         brands: [
           { name: "United Machining", url: "https://www.machining.com" },
           { name: "Emco", url: "https://www.emco-world.com/it/" },
@@ -334,7 +334,7 @@ export const asportazionePages: Record<string, SolutionCategory> = {
       {
         name: "Alesatrici e fresatrici di grandi dimensioni",
         description: "Lavorazioni di precisione su componenti di grandi dimensioni.",
-        image: "/images/soluzioni/fresatura-alesatrici.png",
+        image: "/images/soluzioni/fresatura-alesatrici.jpg",
         brands: [{ name: "Pama", url: "https://pamamachinetools.com/" }],
       },
       {
@@ -352,7 +352,7 @@ export const asportazionePages: Record<string, SolutionCategory> = {
       {
         name: "Centri di tornitura",
         description: "Tornitura di precisione per componenti cilindrici complessi.",
-        image: "/images/soluzioni/tornitura-centri-tornitura.png",
+        image: "/images/soluzioni/tornitura-centri-tornitura.jpg",
         brands: [
           { name: "Biglia", url: "https://www.bigliaspa.it/" },
           { name: "Emco", url: "https://www.emco-world.com/it/" },
